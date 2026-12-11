@@ -1,14 +1,4 @@
 {
-  "2026-12-03": {
-    "Algemeen Dagblad": "covers/algemeen-dagblad-2026-12-03.jpg",
-    "Nederlands Dagblad": "https://storage.pubble.cloud/9ed0159c/paper/4306f386/files/large/1.jpg",
-    "NRC": "https://s3-eu-west-1.amazonaws.com/nrchub/pages/NH/20261203/101-full-58798e.jpg",
-    "Het Parool": "covers/het-parool-2026-12-03.jpg",
-    "Reformatorisch Dagblad": "covers/reformatorisch-dagblad-2026-12-03.jpg",
-    "De Telegraaf": "https://mhu-tlg-webreader-production.twipemobile.com/data/3674/covers/Preview-MEDIUM-292037.jpg",
-    "Trouw": "covers/trouw-2026-12-03.jpg",
-    "de Volkskrant": "covers/de-volkskrant-2026-12-03.jpg"
-  },
   "2026-12-04": {
     "Algemeen Dagblad": "covers/algemeen-dagblad-2026-12-04.jpg",
     "Nederlands Dagblad": "https://storage.pubble.cloud/9ed0159c/paper/e35c519c/files/large/1.jpg",
@@ -68,5 +58,15 @@
     "De Telegraaf": "https://mhu-tlg-webreader-production.twipemobile.com/data/3692/covers/Preview-MEDIUM-294132.jpg",
     "Trouw": "covers/trouw-2026-12-10.jpg",
     "de Volkskrant": "covers/de-volkskrant-2026-12-10.jpg"
+  },
+  "2026-12-11": {
+    "Algemeen Dagblad": "covers/algemeen-dagblad-2026-12-11.jpg",
+    "Nederlands Dagblad": "https://storage.pubble.cloud/9ed0159c/paper/84899195/files/large/1.jpg",
+    "NRC": "https://s3-eu-west-1.amazonaws.com/nrchub/pages/NH/20261211/101-full-25ee91.jpg",
+    "Het Parool": "covers/het-parool-2026-12-11.jpg",
+    "Reformatorisch Dagblad": "https://www.digibron.nl/images/generated/reformatorisch-dagblad/katern-nieuws/2026/12/11/1-large.jpg",
+    "De Telegraaf": "https://mhu-tlg-webreader-production.twipemobile.com/data/3694/covers/Preview-MEDIUM-294235.jpg",
+    "Trouw": "covers/trouw-2026-12-11.jpg",
+    "de Volkskrant": "covers/de-volkskrant-2026-12-11.jpg"
   }
 }
